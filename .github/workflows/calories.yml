@@ -2,7 +2,7 @@ name: Calories APK
 
 on:
   push:
-    branches: ['claude/calories']
+    branches: [main]
   workflow_dispatch:
 
 permissions:
